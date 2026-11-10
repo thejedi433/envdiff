@@ -25,7 +25,7 @@ jobs:
       run: uv python install ${{ matrix.python-version }}
     
     - name: Install dependencies
-      run: uv sync --dev
+      run: uv sync --dev --locked
     
     - name: Run tests with coverage
       run: uv run pytest --cov=envdiff --cov-report=term-missing --cov-fail-under=100
